@@ -3,8 +3,8 @@
 // never reuse Pristine Mundhwa's AW-18582289500 / labels here, that would misattribute conversions.
 // Placeholders below start with REPLACE_ so trackConv() safely no-ops until real IDs are set.
 var AW_ID = 'AW-17833027272'; // PropBillion's Google Ads account (confirmed via mahalaxmi-kohinoor repo + playbook)
-var CONV_WHATSAPP = 'REPLACE_WITH_WHATSAPP_CONV_LABEL'; // KWR_WhatsApp_Click - every wa.me button + both forms
-var CONV_CALL     = 'REPLACE_WITH_CALL_CONV_LABEL';     // KWR_Call_Click - every tel: button (floating call + sticky bar)
+var CONV_WHATSAPP = 'CifnCMK_l8sdEMjNubdC'; // KWR_WhatsApp_Click
+var CONV_CALL     = 'WzP8CMW_l8sdEMjNubdC'; // KWR_Call_Click
 function trackConv(label) {
   if (typeof gtag !== 'function' || !label || label.indexOf('REPLACE_') === 0) return;
   gtag('event', 'conversion', { 'send_to': AW_ID + '/' + label });
