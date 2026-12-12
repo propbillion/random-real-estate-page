@@ -6195,9 +6195,11 @@ section[id], .auto-gallery[id] { scroll-margin-top: 124px; }
   opacity: 0.95;
 }
 
-/* ============================ GATED IMAGE BLUR (+12%) ============================
-   Teaser floor-plan/unit images were blurred at 3px - bumped ~12% per request. */
-.gated > img { filter: blur(3.4px) saturate(1.02) !important; }
+/* ============================ GATED IMAGE BLUR (stronger) ============================
+   All 4 unit-plan teasers use the same generic box layout, so room labels
+   must not be legible pre-download - otherwise all 4 cards look identical.
+   Bumped well past the old 3.4px so only shapes/colour blocks read, not text. */
+.gated > img { filter: blur(11px) saturate(1.05) !important; }
 
 /* ===================== INVENTORY LEFT + SCARCITY BARS ===================== */
 .inv-left {
@@ -6824,4 +6826,26 @@ a:hover > .g-hero .g-knob, .g-hero:hover .g-knob { transform: translateY(-50%) t
   .eoi-table { font-size: 13.5px; }
   .eoi-table th, .eoi-table td { padding: 0.75rem 0.65rem; }
   .eoi-table tbody th { width: 28%; }
+}
+
+/* ============================================================
+   KRISALA LOGO - white chip for contrast on the navy header
+   (logo artwork is black + gold on transparent; header is dark navy)
+   ============================================================ */
+.logo.logo-img-chip {
+  display: inline-flex;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 8px 16px;
+  box-shadow: 0 2px 10px -4px rgba(0,0,0,0.25);
+}
+.logo.logo-img-chip img {
+  display: block;
+  height: 36px;
+  width: auto;
+}
+@media (max-width: 520px) {
+  .logo.logo-img-chip { padding: 6px 12px; border-radius: 8px; }
+  .logo.logo-img-chip img { height: 28px; }
 }
