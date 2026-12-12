@@ -6912,3 +6912,11 @@ a:hover > .g-hero .g-knob, .g-hero:hover .g-knob { transform: translateY(-50%) t
 }
 /* Gallery: portrait images keep their focal point */
 .ag-slide img { object-position: center 60%; }
+
+/* Pricing intro - single carpet line + scroll cue */
+.carpet-line{margin:14px 0 0;font-size:15px;line-height:1.5;color:inherit;opacity:.9;letter-spacing:.01em}
+.carpet-line strong{font-weight:700}
+.see-below{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#C9A45C;text-decoration:none}
+.see-below span{display:inline-block;animation:seeBelowBob 1.6s ease-in-out infinite}
+@keyframes seeBelowBob{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+@media (prefers-reduced-motion:reduce){.see-below span{animation:none}}
