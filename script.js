@@ -2,7 +2,7 @@
 // PENDING: this project needs its OWN Google Ads account ID + its OWN two conversion actions -
 // never reuse Pristine Mundhwa's AW-18582289500 / labels here, that would misattribute conversions.
 // Placeholders below start with REPLACE_ so trackConv() safely no-ops until real IDs are set.
-var AW_ID = 'REPLACE_WITH_AW_ID';
+var AW_ID = 'AW-17833027272'; // PropBillion's Google Ads account (confirmed via mahalaxmi-kohinoor repo + playbook)
 var CONV_WHATSAPP = 'REPLACE_WITH_WHATSAPP_CONV_LABEL'; // KWR_WhatsApp_Click - every wa.me button + both forms
 var CONV_CALL     = 'REPLACE_WITH_CALL_CONV_LABEL';     // KWR_Call_Click - every tel: button (floating call + sticky bar)
 function trackConv(label) {
