@@ -6852,16 +6852,17 @@ a:hover > .g-hero .g-knob, .g-hero:hover .g-knob { transform: translateY(-50%) t
    ACTION CHIPS - more transparent, glassy, beautiful (per feedback)
    ============================================================ */
 .action-chip {
-  background: rgba(255,255,255,0.28) !important;
-  backdrop-filter: blur(10px) saturate(140%) !important;
-  -webkit-backdrop-filter: blur(10px) saturate(140%) !important;
-  border: 1px solid rgba(22, 66, 115, 0.14) !important;
+  background: rgba(255,255,255,0.14) !important;
+  backdrop-filter: blur(16px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(160%) !important;
+  border: 1px solid rgba(255,255,255,0.35) !important;
   color: #164273 !important;
-  box-shadow: 0 4px 14px -8px rgba(22, 66, 115, 0.25) !important;
+  box-shadow: 0 4px 18px -10px rgba(22, 66, 115, 0.3), inset 0 1px 0 rgba(255,255,255,0.4) !important;
 }
 .action-chip:hover {
-  background: rgba(22, 66, 115, 0.9) !important;
-  color: #ffffff !important;
+  background: rgba(255,255,255,0.32) !important;
+  border-color: rgba(255,255,255,0.55) !important;
+  color: #164273 !important;
 }
 
 /* ============================================================
