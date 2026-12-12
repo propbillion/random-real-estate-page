@@ -6891,3 +6891,24 @@ a:hover > .g-hero .g-knob, .g-hero:hover .g-knob { transform: translateY(-50%) t
 }
 .hcp-arrow svg { width: 15px; height: 15px; }
 @media (prefers-reduced-motion: reduce) { .hero-config-pill-tap { animation: none; } }
+
+/* ============================================================
+   HERO - Hafeez Contractor image + credit caption, mobile fit
+   ============================================================ */
+.hero-bg img { object-position: center 35% !important; }
+.hero-arch-credit {
+  position: absolute; z-index: 2; right: 16px; bottom: 14px;
+  font-family: 'Playfair Display', Georgia, serif; font-style: italic;
+  font-size: 12.5px; letter-spacing: .04em; color: rgba(255,255,255,.82);
+  background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  padding: 5px 12px; border-radius: 999px; pointer-events: none;
+}
+.hero-arch-credit b { font-weight: 600; color: #F6D79A; }
+@media (max-width: 520px) {
+  .hb-stars .hb-name { font-size: clamp(26px, 8.2vw, 36px) !important; white-space: normal; }
+  .hb-full { font-size: clamp(15px, 4.4vw, 20px) !important; white-space: nowrap; }
+  .hero-arch-credit { left: 50%; right: auto; transform: translateX(-50%); bottom: 10px; font-size: 11px; white-space: nowrap; }
+}
+/* Gallery: portrait images keep their focal point */
+.ag-slide img { object-position: center 60%; }
